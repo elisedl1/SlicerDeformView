@@ -59,7 +59,7 @@ Clinicians must interpret these resulting deformation fields, either to guide cl
 
 The displacement magnitude and Jacobian determinant address these concerns because they quantify how many millimetres tissue has been displaced near the resection margin.
 
-For example, in image-guided neurosurgery (IGNS), patient-to-image registration is used to align preoperative scans with patient anatomy during surgery. ‘Brain shift’, or non-linear shifts in brain tissue, causes a mismatch between preoperative images and the patient’s current anatomy, necessitating the use of non-linear image registration to deform preoperative images into the intraoperative image space [@abhari2014]. Other use cases include longitudinal studies to monitor disease progression or interventional guidance to maximize therapeutic precision. As non-linear image registration is a general problem, these use cases extend across many anatomical systems and modalities.
+For example, in image-guided neurosurgery (IGNS), patient-to-image registration is used to align preoperative scans with patient anatomy during surgery. 'Brain shift', or non-linear shifts in brain tissue, causes a mismatch between preoperative images and the patient's current anatomy, necessitating the use of non-linear image registration to deform preoperative images into the intraoperative image space [@abhari2014]. Other use cases include longitudinal studies to monitor disease progression or interventional guidance to maximize therapeutic precision. As non-linear image registration is a general problem, these use cases extend across many anatomical systems and modalities.
 
 DeformView addresses these challenges by computing dense, voxel-wise maps of displacement magnitude and local volume change that can be inspected interactively and used in quantitative analysis where deformation is required.
 
@@ -115,9 +115,9 @@ DeformView includes an automated self-test built on Slicer's `ScriptedLoadableMo
 |---|---|---|---|---|
 | Translation; affine (default and oblique orientation) | Linear | Analytic | < 10^-13^ mm | < 10^-14^ |
 | Affine (default and oblique orientation) | Grid | Analytic | < 10^-13^ mm | < 10^-14^ |
-| Sinusoidal (non-linear) | Grid | Analytic | < 10^-13^ mm | 1.6 × 10^-3^ |
-| Smooth curved (non-linear) | B-spline | Slicer evaluation | < 10^-13^ mm | 1.8 × 10^-4^ |
-| Smooth curved (non-linear) | Thin-plate spline | Slicer evaluation | < 10^-13^ mm | 1.1 × 10^-5^ |
+| Sinusoidal (non-linear) | Grid | Analytic | < 10^-13^ mm | 1.6 x 10^-3^ |
+| Smooth curved (non-linear) | B-spline | Slicer evaluation | < 10^-13^ mm | 1.8 x 10^-4^ |
+| Smooth curved (non-linear) | Thin-plate spline | Slicer evaluation | < 10^-13^ mm | 1.1 x 10^-5^ |
 
 : Maximum absolute error against the reference. All tests use anisotropic voxel spacing. Jacobian errors are measured over interior voxels; curved-field values are at 0.5–0.75 mm spacing. \label{tab:validation}
 
