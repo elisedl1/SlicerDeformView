@@ -126,7 +126,7 @@ From \autoref{tab:validation}, DeformView reproduces every linear deformation fi
 
 # AI usage disclosure
 
-Generative AI tools (Claude Sonnet 4.6) were used in the development of this software, specifically for debugging purposes. The authors have reviewed and validated all AI-assisted code output and made all core design decisions. AI was not used to write this manuscript or prepare supporting materials.
+Generative AI tools (Claude, Anthropic; including Claude Sonnet 4.6) were used for debugging during software development, including testing and validation scripts, and for making comments throughout the coding process for readability. As well as for editing parts of the manuscript, including table formatting in markdown format in the Validation section and the README testing documentation. The authors have reviewed and validated all AI-assisted code output and made all core design decisions. 
 
 # References
 
