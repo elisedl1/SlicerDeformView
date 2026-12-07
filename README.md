@@ -211,7 +211,7 @@ To cite this work:
 
 Frolick, I., Donszelmann-Lund, E., Choksi, T., Léger, É., Christin, R., Siddiqi, K., & Collins, D. L. (2026). DeformView: Quantitative Visualization of Non-Linear Deformation Fields (Version 1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24946211
 
-[[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.19008733-blue.svg)(https://doi.org/10.5281/zenodo.19008733](https://doi.org/10.5281/zenodo.24946211)]](https://doi.org/10.5281/zenodo.24946211)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24946211-blue.svg)](https://doi.org/10.5281/zenodo.24946211)
 
 ---
 ## License
