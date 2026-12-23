@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use DeformView, please cite the paper below."
+title: "DeformView: Quantitative Visualization of Non-Linear Deformation Fields"
+type: software
+license: MIT
+version: "1.2"
+doi: 10.5281/zenodo.24946211
+repository-code: "https://github.com/elisedl1/SlicerDeformView"
+authors:
+  - family-names: Frolick
+    given-names: Isabel
+    orcid: "https://orcid.org/0009-0001-5947-6973"
+    affiliation: "McGill University; Montreal Neurological Institute"
+  - family-names: Donszelmann-Lund
+    given-names: Elise
+    orcid: "https://orcid.org/0009-0000-4634-9118"
+    affiliation: "McGill University; Montreal Neurological Institute"
+  - family-names: Choksi
+    given-names: Taj
+    orcid: "https://orcid.org/0009-0004-2793-410X"
+    affiliation: "Imperial College London"
+  - family-names: Léger
+    given-names: Étienne
+    orcid: "https://orcid.org/0000-0001-5452-9266"
+    affiliation: "Montreal Neurological Institute"
+  - family-names: Christin
+    given-names: Raphaël
+    orcid: "https://orcid.org/0009-0007-5769-9309"
+    affiliation: "McGill University; Montreal Neurological Institute"
+  - family-names: Siddiqi
+    given-names: Kaleem
+    orcid: "https://orcid.org/0000-0002-7347-9716"
+    affiliation: "McGill University"
+  - family-names: Collins
+    given-names: D. Louis
+    orcid: "https://orcid.org/0000-0002-8432-7021"
+    affiliation: "McGill University; Montreal Neurological Institute"
+preferred-citation:
+  type: article
+  title: "DeformView: Quantitative Visualization of Non-Linear Deformation Fields"
+  journal: "Journal of Open Source Software"
+  year: 2026
+  volume: 11
+  issue: 128
+  start: 11326
+  doi: 10.21105/joss.11326
+  authors:
+    - family-names: Frolick
+      given-names: Isabel
+    - family-names: Donszelmann-Lund
+      given-names: Elise
+    - family-names: Choksi
+      given-names: Taj
+    - family-names: Léger
+      given-names: Étienne
+    - family-names: Christin
+      given-names: Raphaël
+    - family-names: Siddiqi
+      given-names: Kaleem
+    - family-names: Collins
+      given-names: D. Louis
