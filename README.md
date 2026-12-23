@@ -207,12 +207,28 @@ Passed: non-linear thin-plate spline transform
 
 ---
 
-To cite this work:
+[![JOSS](https://joss.theoj.org/papers/10.21105/joss.11326/status.svg)](https://doi.org/10.21105/joss.11326)
+[![Zenodo](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24946211-blue.svg)](https://doi.org/10.5281/zenodo.24946211)
 
-Frolick, I., Donszelmann-Lund, E., Choksi, T., Léger, É., Christin, R., Siddiqi, K., & Collins, D. L. (2026). DeformView: Quantitative Visualization of Non-Linear Deformation Fields (Version 1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24946211
+## Citation
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24946211-blue.svg)](https://doi.org/10.5281/zenodo.24946211)
+To cite this work, please use:
 
+Frolick, I., Donszelmann-Lund, E., Choksi, T., Léger, É., Christin, R., Siddiqi, K., & Collins, D. L. (2026). DeformView: Quantitative Visualization of Non-Linear Deformation Fields. *Journal of Open Source Software*, 11(128), 11326. https://doi.org/10.21105/joss.11326
+
+```bibtex
+@article{Frolick2026DeformView,
+  author  = {Frolick, Isabel and Donszelmann-Lund, Elise and Choksi, Taj and L{\'e}ger, {\'E}tienne and Christin, Rapha{\"e}l and Siddiqi, Kaleem and Collins, D. Louis},
+  title   = {DeformView: Quantitative Visualization of Non-Linear Deformation Fields},
+  journal = {Journal of Open Source Software},
+  year    = {2026},
+  volume  = {11},
+  number  = {128},
+  pages   = {11326},
+  doi     = {10.21105/joss.11326},
+  url     = {https://doi.org/10.21105/joss.11326}
+}
+```
 ---
 ## License
 
